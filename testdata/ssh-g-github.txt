@@ -1,0 +1,12 @@
+host github.com
+user git
+hostname github.com
+port 22
+addressfamily any
+batchmode no
+identitiesonly yes
+identityfile ~/.ssh/id_ed25519_github
+identityfile ~/.ssh/id_ed25519
+userknownhostsfile ~/.ssh/known_hosts ~/.ssh/known_hosts2
+proxyjump
+hostkeyalias

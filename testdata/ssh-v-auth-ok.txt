@@ -1,0 +1,7 @@
+debug1: Connecting to bastion.example.com [203.0.113.50] port 2222.
+debug1: Connection established.
+debug1: Remote protocol version 2.0, remote software version OpenSSH_9.6
+debug1: Authenticating to bastion.example.com:2222 as 'deploy'
+debug1: Offering public key: /home/sam/.ssh/id_ed25519 ED25519 SHA256:okkey explicit
+debug1: Server accepts key: /home/sam/.ssh/id_ed25519 ED25519 SHA256:okkey
+debug1: Authentication succeeded (publickey).

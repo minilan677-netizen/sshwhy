@@ -1,0 +1,8 @@
+debug1: Connecting to github.com [140.82.112.4] port 22.
+debug1: Connection established.
+debug1: Remote protocol version 2.0, remote software version babeld-123
+debug1: Authenticating to github.com:22 as 'git'
+debug1: Offering public key: /home/sam/.ssh/id_ed25519 ED25519 SHA256:abcde12345 explicit
+debug1: Server accepts key: /home/sam/.ssh/id_ed25519 ED25519 SHA256:abcde12345
+debug1: Authentication succeeded (publickey).
+Hi octocat! You've successfully authenticated, but GitHub does not provide shell access.

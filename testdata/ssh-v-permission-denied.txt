@@ -1,0 +1,15 @@
+debug1: Reading configuration data /home/sam/.ssh/config
+debug1: /home/sam/.ssh/config line 12: Applying options for github.com
+debug1: Connecting to github.com [140.82.112.3] port 22.
+debug1: Connection established.
+debug1: identity file /home/sam/.ssh/id_ed25519 type 3
+debug1: Local version string SSH-2.0-OpenSSH_9.6
+debug1: Remote protocol version 2.0, remote software version babeld-123
+debug1: Authenticating to github.com:22 as 'git'
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_ed25519 ED25519 SHA256:abcde12345 explicit
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_rsa RSA SHA256:fghij67890 agent
+debug1: Authentications that can continue: publickey
+debug1: No more authentication methods to try.
+git@github.com: Permission denied (publickey).

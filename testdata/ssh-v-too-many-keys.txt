@@ -1,0 +1,18 @@
+debug1: Connecting to git.example.com [203.0.113.8] port 22.
+debug1: Connection established.
+debug1: Remote protocol version 2.0, remote software version OpenSSH_9.6
+debug1: Authenticating to git.example.com:22 as 'git'
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_rsa RSA SHA256:k1 agent
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_rsa2 RSA SHA256:k2 agent
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_rsa3 RSA SHA256:k3 agent
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_rsa4 RSA SHA256:k4 agent
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_rsa5 RSA SHA256:k5 agent
+debug1: Authentications that can continue: publickey
+debug1: Offering public key: /home/sam/.ssh/id_ed25519 ED25519 SHA256:k6 agent
+Received disconnect from 203.0.113.8 port 22:2: Too many authentication failures
+Disconnected from 203.0.113.8 port 22
